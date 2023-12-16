@@ -6,6 +6,6 @@ The UOC can sign technology transfer agreements with companies and institutions.
 
 * We offer training courses tailored for companies and institutions, available both online and on-site, focusing on machine translation and terminology extraction. Our commitment extends to fostering collaboration with universities through engaging teaching activities, including the provision of complimentary seminars on machine translation and terminology extraction. Moreover, our teaching materials are openly accessible with a free license, allowing you to seamlessly integrate them into your own educational activities.
 
-* We offer assessment on how to train and integrate neural machine translation systems into your translation workflow.
+* We offer advice on how to train and integrate neural machine translation systems into your translation workflow.
 
 For inquiries on technology transfer projects and agreements, contact Dr. Antoni Oliver (aoliverg@uoc.edu).
