@@ -9,7 +9,7 @@
 ## El projecte MTUOC
 * [Home](https://github.com/aoliverg/MTUOC-project/wiki/El-projecte-MTUOC)
 * [Components](https://github.com/aoliverg/MTUOC-project/wiki/Components-del-projecte)
-* [Documentació](https://github.com/aoliverg/MTUOC-project/wiki/Documentaci%C3%B39)
+* [Documentació](https://github.com/aoliverg/MTUOC-project/wiki/Documentaci%C3%B3)
 * [Formació](https://github.com/aoliverg/MTUOC-project/wiki/Formaci%C3%B3)
 * [Transferència de tecnologia](https://github.com/aoliverg/MTUOC-project/wiki/Transfer%C3%A8ncia-de-tecnologia)
 * [Publicacions](https://github.com/aoliverg/MTUOC-project/wiki/Publicacions)
