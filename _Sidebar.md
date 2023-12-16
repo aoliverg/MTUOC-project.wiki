@@ -3,7 +3,7 @@
 * [Components](https://github.com/aoliverg/MTUOC-project/wiki/Components-of-the-project)
 * [Documentation](https://github.com/aoliverg/MTUOC-project/wiki/Documentation)
 * [Training](https://github.com/aoliverg/MTUOC-project/wiki/Training)
-* [Technology transfer]
+* [Technology transfer](https://github.com/aoliverg/MTUOC-project/wiki/Technology-transfer)
 
 ## El projecte MTUOC
 * [Home](https://github.com/aoliverg/MTUOC-project/wiki/El-projecte-MTUOC)
