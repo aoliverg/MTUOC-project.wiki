@@ -1,4 +1,4 @@
-La UOC pot signar acords de transferècnia de tecnologia amb empreses i institucions. Aquests acorts es poden establir per dur a terme, entre d'altres, les següents activitats:
+La UOC pot signar acords de transferècnia de tecnologia amb empreses i institucions. Aquests acords es poden establir per dur a terme, entre d'altres, les següents activitats:
 
 * We specialize in the development of customized neural machine translation (NMT) systems tailored to any language pair and subject. Once the system is meticulously trained, our MTUOC server can be seamlessly configured. This versatile server is designed to be installed on any computer, with or without GPU units, and is compatible with virtual servers. Once operational, the server becomes a powerful tool for translating an unlimited number of texts, and there are no charges based on volume. Importantly, as the server can be locally deployed within your company premises, it ensures the utmost confidentiality. No sensitive information leaves your organization, guaranteeing complete data security.
 
