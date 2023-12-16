@@ -1,4 +1,4 @@
-## Curs online i materials docents
+## Curs en línia i materials docents
 
 ### Curs pràctic de Traducció Automàtica
 
