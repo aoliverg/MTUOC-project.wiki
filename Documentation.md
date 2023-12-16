@@ -1,4 +1,4 @@
-Each component has its own documentation in their respective Wikis. Here you can find the links to the documentation for each componen:
+Each component has its own documentation in their respective Wikis. Here you can find the links to the documentation for each component:
 
 * [MTUOC-any2text](https://github.com/aoliverg/MTUOC-any2text/wiki/MTUOC%E2%80%90any2text-(eng)): Scripts for converting several format files to text.
 * [MTUOC-TMX2tabtxt](https://github.com/aoliverg/MTUOC-TMX2tabtxt/wiki): Scripts and programs for the conversion of TMX files into tabbed text files (tsv).
