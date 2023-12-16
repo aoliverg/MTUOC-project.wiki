@@ -4,6 +4,7 @@
 * [Documentation](https://github.com/aoliverg/MTUOC-project/wiki/Documentation)
 * [Training](https://github.com/aoliverg/MTUOC-project/wiki/Training)
 * [Technology transfer](https://github.com/aoliverg/MTUOC-project/wiki/Technology-transfer)
+* [Publications}
 
 ## El projecte MTUOC
 * [Home](https://github.com/aoliverg/MTUOC-project/wiki/El-projecte-MTUOC)
@@ -11,6 +12,7 @@
 * [Documentació]
 * [Formació]
 * [Transferència de tecnologia]
+* [Publicacions]
 
 ## El proyecto MTUOC
 * [Home](https://github.com/aoliverg/MTUOC-project/wiki/El-proyecto-MTUOC)
@@ -18,3 +20,4 @@
 * [Documentación]
 * [Formación]
 * [Transferencia de tecnología]
+* [Publicaciones]
