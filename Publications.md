@@ -5,7 +5,7 @@
 
 Oliver, A. (in press). Entrenamiento de motores de traducción automática. In M. del Mar Sánchez & C. Rico (Eds.), Traducción automática y especialidades de traducción. Peter Lang.
 
-Oliver, A. (2023). Author tailored neural machine translation systems for literary works. In A. Rothwell,A. Way, & R. Youdale (Eds.), Computer-assisted literary translation. Routledge – Taylor Francis Group.
+Oliver, A. (2023). Author tailored neural machine translation systems for literary works. In A. Rothwell,A. Way, & R. Youdale (Eds.), Computer-assisted literary translation. Routledge – Taylor Francis Group. [**Publisher site**](https://www.routledge.com/Computer-Assisted-Literary-Translation/Rothwell-Way-Youdale/p/book/9781032413006)
 
 ## Papers in conference proceedings
 
