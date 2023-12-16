@@ -1,4 +1,12 @@
+## Online course and teaching materials
 
+### A Practical Course On Machine Translation
+
+You can follow the course [A Practical Course On Machine Translation](https://github.com/aoliverg/a_practical_course_on_machine_translation) and freely use all the teaching materials and resources.
+
+## Current and future events
+
+No events scheduled.
 
 ## Past events
 
