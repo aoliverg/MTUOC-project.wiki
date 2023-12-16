@@ -4,7 +4,7 @@ La UOC puede firmar acuerdos de transferencia de tecnología con empresas e inst
 
 * También somos especialistas en el desarrollo de recursos lingüísticos, incluyendo corpus paralelos y comparables, así como bases de datos terminológicas. Conocemos a fondo las técnicas de extracción automática de terminología, y hemos desarrollado una herramienta propia, [TBXTools](https://github.com/aoliverg/TBXTools), que se distribuye bajo licencia libre.
 
-* Ofrecemos cursos de formación a medida para empresas e instituciones, disponibles tanto online como in situ, centrados en la traducción automática y la extracción de terminología. Nuestro compromiso se extiende a fomentar la colaboración con las Universidades mediante actividades docentes atractivas, incluida la impartición de seminarios sobre traducción automática y extracción de terminología. Además, nuestros materiales didácticos son de acceso abierto con una licencia gratuita, lo que le permite integrarlos perfectamente en sus actividades educativas.
+* Ofrecemos cursos de formación a medida para empresas e instituciones, disponibles tanto online como in situ, centrados en la traducción automática y la extracción de terminología. Nuestro compromiso se extiende a fomentar la colaboración con las Universidades mediante actividades docentes atractivas, incluida la impartición de seminarios sobre traducción automática y extracción de terminología. Además, nuestros materiales didácticos son de acceso abierto con una licencia libre, lo que le permite integrarlos perfectamente en sus actividades educativas.
 
 * Ofrecemos asesoramiento sobre cómo entrenar e integrar sistemas de traducción automática neuronal en su flujo de trabajo de traducción.
 
