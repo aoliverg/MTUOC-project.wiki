@@ -19,5 +19,5 @@
 * [Componentes](https://github.com/aoliverg/MTUOC-project/wiki/Componentes-del-proyecto)
 * [Documentación](https://github.com/aoliverg/MTUOC-project/wiki/Documentaci%C3%B3n)
 * [Formación](https://github.com/aoliverg/MTUOC-project/wiki/Formaci%C3%B3n)
-* [Transferencia de tecnología]
+* [Transferencia de tecnología](https://github.com/aoliverg/MTUOC-project/wiki/Transferencia-de-tecnolog%C3%ADa)
 * [Publicaciones]
