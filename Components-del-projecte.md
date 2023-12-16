@@ -10,7 +10,7 @@ El projecte MTUOC té els següents components:
 * [MTUOC-clean-parallel-corpus](https://github.com/aoliverg/MTUOC-clean-parallel-corpus): Un script de Python per a la neteja de corpus paral·lels.
 * [MTUOC-PCorpus-rescorer](https://github.com/aoliverg/MTUOC-PCorpus-rescorer): Un conjunt de programes per a re-avaluar corpus paral·lels.
 * [MTUOC-corpus-combination](https://github.com/aoliverg/MTUOC-corpus-combination): Un programa desenvolupat en Python per a seleccionar segments similars d'un corpus paral·lel de gran mida.
-* [MTUOC-corpus-preprocessing](https://github.com/aoliverg/MTUOC-corpus-preprocessing): Un script MTUOC script per a preprocessar corpus paral·lels per a l'entrenament de sistemes de traducció automàtica.
+* [MTUOC-corpus-preprocessing](https://github.com/aoliverg/MTUOC-corpus-preprocessing): Un script MTUOC per a preprocessar corpus paral·lels per a l'entrenament de sistemes de traducció automàtica.
 * [MTUOC-training-scripts](https://github.com/aoliverg/MTUOC-training-scripts): Scripts i arxius de configuració per a entrenar sistemes de traducció automàtica (Moses, Marian, OpenNMT...)
 * [MTUOC-server](https://github.com/aoliverg/MTUOC-server): Un servidor per a posar en marxa sistemes de traducció automàtica.
 * [MTUOC-eval](https://github.com/aoliverg/MTUOC-eval): Un programa fàcil de fer servir per a l'avaluació de sistemes de traducció automàtica mitjaçant mètriques automàtiques.
