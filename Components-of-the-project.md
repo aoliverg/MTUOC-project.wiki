@@ -17,7 +17,7 @@ The MTUOC project has the following components:
 * [PosEdiOn](https://github.com/aoliverg/PosEdiOn): A set of programs to perform translation and post-edition experiments and calculate post-edition effort indicators.
 * [MTUOC-translator](https://github.com/aoliverg/MTUOC-translator): A set of programs to translate files with the MTUOC server.
 * MTUOC-editor: TO DO
-* [MTUOC-novaIEC](https://github.com/aoliverg/MTUOC-novaIEC): A simple script and data file to chang Catalan texts from old ortography to new othograpy. All changes have been taken from [ORTOGRAFIA Modificacions entrades DIEC2](https://www.iec.cat/llengua/documents/ORTOGRAFIA-Modificacions%20entrades%20DIEC2.pdf).
+* [MTUOC-novaIEC](https://github.com/aoliverg/MTUOC-novaIEC): A simple script and data file to change Catalan texts from old ortography to new othograpy. All changes have been taken from [ORTOGRAFIA Modificacions entrades DIEC2](https://www.iec.cat/llengua/documents/ORTOGRAFIA-Modificacions%20entrades%20DIEC2.pdf).
 * [MTUOC-Trados-plugin](https://github.com/aoliverg/MTUOC-Trados-plugin): A plug-in for Trados to use MTUOC machine translation servers
 * [MTUOC](https://github.com/aoliverg/MTUOC): General files and scripts for the project MTUOC.
 
