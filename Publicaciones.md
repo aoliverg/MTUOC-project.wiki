@@ -1,7 +1,7 @@
 ## Artículos en revistas indexadas
 
 
-## Libros y capítuls de libro
+## Libros y capítulos de libro
 
 Oliver, A. (in press). Entrenamiento de motores de traducción automática. In M. del Mar Sánchez & C. Rico (Eds.), Traducción automática y especialidades de traducción. Peter Lang.
 
